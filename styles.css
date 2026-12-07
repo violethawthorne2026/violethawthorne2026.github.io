@@ -1,0 +1,207 @@
+/* Violet Hawthorne*/
+/* please make sure you change the name of this file to styles.css */
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Tahoma', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    position: relative;
+}
+
+/* Background Image with Transparency */
+/* need position: fixed; and top: 0; left: 0; */
+body:before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('background.jpeg');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.6;
+    z-index: -1;}
+
+
+
+.profile-image {
+    display: block;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+
+
+h2 {
+    border: 2px solid #6b467c;
+    padding: 8px 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    color: #6b467c;
+}
+h3 {
+    border: 1px solid #8e6aa8;
+    padding: 5px 10px;
+    display: inline-block;
+    border-radius: 4px;
+    color: #6b467c;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+p {
+    background-color: rgba(142, 106, 168, 0.5);
+    padding: 10px;
+    border-radius: 5px;
+}
+li {
+    background-color: rgba(147, 110, 174, 0.5);
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+}
+
+/* Navigation Tabs */
+.tab-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.tab-button {
+    background-color: #6b467c;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.tab-button:hover {
+    background-color: #8e6aa8;
+}
+
+.tab-button.active {
+    background-color: #8e6aa8;
+    font-weight: bold;
+}
+/* Hide inactive tabs */
+.tab-content {
+    display: none;
+}
+
+/* Show active tab */
+.tab-content.active {
+    display: block;
+}
+
+.cv-button {
+    display: inline-block;
+    background-color: #6b467c;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.cv-button:hover {
+    background-color: #8e6aa8;
+}
+
+/* Presentation Section */
+.presentation {
+    background-color: rgba(255, 255, 255, 0.85);
+    border-left: 4px solid #6b467c;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+/* Presentation Titles */
+.presentation h3 {
+    display: block;
+    border: none;
+    padding: 0;
+    margin: 0 0 10px 0;
+    color: #6b467c;
+}
+
+/* Presentation Descriptions */
+.presentation p {
+    background-color: transparent;
+    padding: 5px 0;
+    margin: 5px 0;
+}
+
+/* Presentation Links */
+.presentation a {
+    display: inline-block;
+    color: #6b467c;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Presentation Categories */
+.presentation-group {
+    background-color: rgba(255, 255, 255, 0.85);
+    border-left: 4px solid #6b467c;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+/* Category Headings */
+.presentation-group h3 {
+    display: block;
+    border: none;
+    padding: 0;
+    margin: 5px 0 15px 0;
+}
+
+/* Subheadings */
+.presentation-group h4 {
+    color: #6b467c;
+    margin: 20px 0 10px 0;
+}
+
+/* Individual Presentation Entries */
+.presentation-entry {
+    background-color: transparent;
+    padding: 12px 0;
+    margin-bottom: 10px;
+    border-bottom: 1px solid rgba(107, 70, 124, 0.3);
+    line-height: 1.8;
+}
+
+/* Presentation Filter */
+#presentation-filter {
+    padding: 8px 12px;
+    margin: 10px 0 20px 10px;
+    border: 1px solid #8e6aa8;
+    border-radius: 5px;
+    background-color: white;
+    color: #6b467c;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#presentation-filter:focus {
+    outline: 2px solid #8e6aa8;
+}
+

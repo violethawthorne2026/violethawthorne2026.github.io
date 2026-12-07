@@ -1,0 +1,252 @@
+<!--specifying english, define document as HTML 5-->
+<!DOCTYPE html>
+<html lang="en">
+
+<!--set viewpoint & title-->
+<!--Website format inspired demo 1 from CS11 P0 templates-->
+<head>
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content="width=device-width, initial-scale=1.0">
+    <title> Violet Hawthorne - About Me</title>
+    <link rel="stylesheet" href="styles.css">
+
+
+</head>
+
+<body>
+
+<header>
+    <img src="profile.jpeg" alt="Violet Hawthorne Profile picture" class="profile-image">
+
+    <h1>Violet Hawthorne</h1>
+
+<a href="Hawthorne_CV.pdf" download class="cv-button">
+    Download CV
+</a>
+
+    <hr>
+
+    <p>
+        <a href="mailto:violetha@uoregon.edu">violetha@uoregon.edu</a>
+        |
+        <a href="tel:541555870">(541) 555-870</a>
+        |
+        <a href="https://www.linkedin.com/in/violet-hawthorne-a65416375/"
+           target="_blank" rel="noopener noreferrer">
+            LinkedIn
+        </a>
+    </p>
+</header>
+
+<!-- Navigation tabs -->
+<nav class="tab-navigation">
+    <button class="tab-button active" data-tab="about">
+        About Me
+    </button>
+
+    <button class="tab-button" data-tab="research">
+        Research & Experience
+    </button>
+
+    <button class="tab-button" data-tab="presentations">
+        Presentations
+    </button>
+
+    <button class="tab-button" data-tab="contact">
+        Contact
+    </button>
+</nav>
+
+<main>
+
+    <!-- About Me tab -->
+    <section id="about" class="tab-content active">
+
+        <h2>Personal Information</h2>
+
+        <p>
+            My primary interest involves hormones and behavior.
+            I use a bio-psycho-social model to understand both
+            mental and physical health. I look at minimally
+            invasive biomarkers of stress.
+        </p>
+
+        <h2>Education</h2>
+
+        <p>
+            In my senior year of my B.S. in Psychology with a
+            minor in sociology and global health |
+            University of Oregon, 2023-current
+        </p>
+
+        <h2>Skills</h2>
+
+        <h3>Technical Skills</h3>
+
+        <ul>
+            <li>ELISA Immunoassays</li>
+            <li>Sample Organization</li>
+            <li>Hair Preparation</li>
+            <li>Saliva Preparation</li>
+            <li>Training Students</li>
+            <li>Sample Collection</li>
+            <li>Lab Management</li>
+        </ul>
+
+        <h3>Soft Skills</h3>
+
+        <ul>
+            <li>Problem Solving</li>
+            <li>Attention to Detail</li>
+            <li>Passionate</li>
+            <li>Enjoys Working with Others</li>
+        </ul>
+
+    </section>
+
+    <!-- Research & Experience tab -->
+    <section id="research" class="tab-content">
+
+        <h2>Featured Research Projects</h2>
+
+        <h3>SOS Project</h3>
+
+        <p>
+            Worked with a team of pubertal experts in developing
+            a way to segment MRI images to measure the
+            sphenoid occipital synchondrosis.
+        </p>
+
+        <h3>Testosterone and Motivation</h3>
+
+        <p>
+            Sample collection and analysis in a recent study
+            measuring athletes' testosterone reactivity
+            to a running task.
+        </p>
+
+    </section>
+
+   <!-- Presentations tab -->
+<section id="presentations" class="tab-content">
+
+    <h2>Presentations</h2>
+
+    <label for="presentation-filter">
+    Filter by presentation type:
+</label>
+
+<select id="presentation-filter">
+    <option value="All">All Presentations</option>
+    <option value="Poster">Poster Presentations</option>
+    <option value="Oral">Oral Presentations</option>
+</select>
+
+
+
+
+    <!-- Poster Presentations -->
+<div class="presentation-group" id="poster-presentations">
+
+    <h3>Poster Presentations</h3>
+
+        <p class="presentation-entry">
+            Hawthorne, V.E., Hwang, D.I., Locke A.K., Russell N.W.,
+            Van Steenis A.L., Snodgrass J.J., Shirtcliff E.A.
+            (2027, March 31st). Time-To-Exhaustion Exercise Paradigm
+            Disrupts Diurnal Testosterone in Saliva
+            [Poster presentation]. Human Biology Association
+            (Poster submission under review).
+        </p>
+
+        <p class="presentation-entry">
+            Hawthorne, V.E., Hwang, D.I., Locke A.K., Russell N.W.,
+            Van Steenis A.L., Snodgrass J.J., Shirtcliff E.A.
+            (2027, May 20th). Time-To-Exhaustion Exercise Paradigm
+            Disrupts Diurnal Testosterone in Saliva
+            [Poster presentation]. University of Oregon
+            Undergraduate Research Symposium
+            (Poster submission under review).
+        </p>
+
+    </div>
+
+    <!-- Oral Presentations -->
+    <div class="presentation-group" id="oral-presentations">
+
+    <h3>Oral Presentations</h3>
+
+        <h4>Presented in Lab</h4>
+
+        <p class="presentation-entry">
+            Hawthorne, V.E. (2025, February 5th).
+            Importance of 11β-hydroxysteroid dehydrogenase;
+            how Maternal Stress Impacts the Endocrine Function
+            of the Fetal-Placental Unit (in Rats)
+            [oral presentation]. S.P.I.T. Lab.
+        </p>
+
+        <p class="presentation-entry">
+            Hawthorne, V.E., Vasquez, V.V. (2025, March 12th).
+            Practicality of Bio-Specimen Collection
+            [oral presentation]. S.P.I.T. Lab.
+        </p>
+
+        <h4>Selected Course Capstone</h4>
+
+        <p class="presentation-entry">
+            Hawthorne, V.E. (2026, June 5th).
+            Biological Mechanisms Behind Human Connection
+            [oral presentation]. Course capstone for PSY 450
+            (Hormones and Behavior).
+        </p>
+
+        <p class="presentation-entry">
+            Hawthorne, V.E. (2026, May 20th).
+            Female Sexual Behavior– A critique of our Measures
+            [oral presentation]. Course capstone for PSY 450
+            (Hormones and Behavior).
+        </p>
+
+        <p class="presentation-entry">
+            Hawthorne, V.E. (2026, February 13th).
+            Blame, Responsibility, and Mental Illness
+            [oral presentation]. Course capstone for SOC 484
+            (Punishment and Control).
+        </p>
+
+    </div>
+
+</section>
+    <!-- Contact tab -->
+    <section id="contact" class="tab-content">
+
+        <h2>Contact Me</h2>
+
+        <p>
+            For professional inquiries, questions, or
+            collaboration opportunities, please reach out.
+        </p>
+
+        <p>
+            Email:
+            <a href="mailto:violetha@uoregon.edu">
+                violetha@uoregon.edu
+            </a>
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>
+        © 2026 Violet Hawthorne | Background Image from Violet Hawthorne
+    </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
